@@ -8,3 +8,4 @@
 2. Fetch and pull
 3. Create a new branch using
    * {name}/develop/***
+4. PR from your branch into develop
