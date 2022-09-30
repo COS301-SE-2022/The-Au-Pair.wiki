@@ -9,6 +9,3 @@
 ### Figma project
 
 https://www.figma.com/file/nwkUqyRZVh3x5Cql2sC7Zw/Mock-Ups?node-id=0%3A1
-
-### Mock-ups screenshots
-
