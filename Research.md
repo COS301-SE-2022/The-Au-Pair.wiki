@@ -1,5 +1,29 @@
 # Research
 
+## User base
+
+We needed to conduct research to deduce what the large majority of our user base would be, so that we could design our applications UI and functionality to be pleasing and intuitive for our expected users, where we concluded the following:
+
+Parent users would simply be both dads and moms that:
+* Have children
+* Are primary caregivers for their children
+* Are busy enough such that they don't have time to look after their children full time.
+* In households that consist of a mother and father, the mother will handle most of the au pair related duties.
+
+From the criteria mentioned above we expect the large majority of parent users to fit the inferred profiles below:
+* Both mothers and fathers
+* 20-23 year old moms who had children early and have to work long hours 
+* 24-30 year old mothers/fathers who work full time and need to have their young children looked after during the day, take to and from school
+* 30+ year old parents who need an au pair intermittently when they would otherwise have left a young child alone.
+
+An au pair user would use the application to handle the complication of finding suitable families to care for.  Typically au pairs are female (according to studies, approximately 90%) and in a typical age range from low twenties to mid thirties.
+
+From to the criteria mentioned above, we expect the large majority of au pair users to fit the inferred profiles below:
+* 18-22 year olds as graduates looking for a starter job, who would perhaps au pair for smaller families.
+* 22-35 year old females who au pair full time for larger families.
+* 18-35 males who may also au pair for small/large families.
+
+
 ## Technical
 
 ### Tech Stack
