@@ -1,6 +1,6 @@
 ## Daniel Azmanov 
 
-[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/daniel-azmanov-8b4235239)[![GitHub][github-shield]](https://github.com/d-azmanov)
+[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/daniel-azmanov-8b4235239)[![GitHub][github-shield]](https://github.com/d-azmanov)[![Email][daniel-email]](mailto:danielazmanov@gmail.com)
 
 <img src="https://user-images.githubusercontent.com/100611949/167245024-d43da573-93e8-48ff-8e05-e2853301a464.png"  align="left" height="150px"/>
 
@@ -11,7 +11,7 @@ As a third-year computer scientist, I have developed an expansive knowledge and 
 
 ## Ruben Brits  
 
-[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/ruben-brits-3560401b1)[![GitHub][github-shield]](https://github.com/Ruben-Brits)
+[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/ruben-brits-3560401b1)[![GitHub][github-shield]](https://github.com/Ruben-Brits)[![Email][ruben-email]](mailto:britsruben03@gmail.com)
 
 <img src="https://user-images.githubusercontent.com/100611949/167244605-d14b671b-8a1d-49ae-8c51-1fc6a3ae59df.png" align="left" height="150px"/>
 
@@ -22,7 +22,7 @@ For the last 1.5 years I have been working as a software developer for a big com
 
 ## Kyle Pottinger  
 
-[![LinkedIn][linkedin-shield]](http://www.linkedin.com/in/kyle-pottinger-4b3231239)[![GitHub][github-shield]](https://github.com/PxttytheThxtty)
+[![LinkedIn][linkedin-shield]](http://www.linkedin.com/in/kyle-pottinger-4b3231239)[![GitHub][github-shield]](https://github.com/PxttytheThxtty)[![Email][kyle-email]](mailto:kpottinger91@gmail.com)
 
 <img src="https://user-images.githubusercontent.com/100611949/167244611-6bce30d7-8450-4664-9530-856167844606.png" align="left" height="150px"/>
 
@@ -33,7 +33,7 @@ Over the years of learning programming, I have become proficient in languages su
 
 ## Reece Stephenson  
 
-[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/reece-stephenson-15b6381b3)[![GitHub][github-shield]](https://github.com/ricecakesreece)
+[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/reece-stephenson-15b6381b3)[![GitHub][github-shield]](https://github.com/ricecakesreece)[![Email][reece-email]](mailto:r.james.stephenson@gmail.com)
 
 <img src="https://user-images.githubusercontent.com/100611949/167244616-62310b93-7b70-4aff-9fb3-b3af5aa04c97.png" align="left" height="150px"/>
 
@@ -44,7 +44,7 @@ I have learnt and used many programming languages and frameworks throughout my s
 
 ## Seyuran Pillay 
 
-[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/priyolan-pillay-a603971b3)[![GitHub][github-shield]](https://github.com/priyo5)
+[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/priyolan-pillay-a603971b3)[![GitHub][github-shield]](https://github.com/priyo5)[![Email][ruben-email]](mailto:priyolan.pillay@gmail.com)
 
 <img src="https://user-images.githubusercontent.com/100611949/167244623-60d184e0-29f2-49d7-86a1-d9b7cd0bce22.png" align="left" height="150px"/>
 
@@ -54,3 +54,8 @@ During the 7 years of my coding experience, I have learned a large variety of la
 
 [linkedin-shield]: https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
 [github-shield]: https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white
+[daniel-email]: https://img.shields.io/badge/%E2%9C%89%EF%B8%8F-danielazmanov%40gmail.com-white?style=for-the-badge
+[ruben-email]: https://img.shields.io/badge/%E2%9C%89%EF%B8%8F-britsruben03%40gmail.com-white?style=for-the-badge
+[kyle-email]: https://img.shields.io/badge/%E2%9C%89%EF%B8%8F-kpottinger91%40gmail.com-white?style=for-the-badge
+[reece-email]: https://img.shields.io/badge/%E2%9C%89%EF%B8%8F-r.james.stephenson%40gmail.com-white?style=for-the-badge
+[priyo-email]: https://img.shields.io/badge/%E2%9C%89%EF%B8%8F-priyolan.pillay%40gmail.com-white?style=for-the-badge
