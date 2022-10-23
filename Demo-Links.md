@@ -1,14 +1,14 @@
 <!-- All demo information -->
 ### Demo 1
 
-<a href="https://drive.google.com/file/d/1iBMNdAej-kbDxPGT9k8_Q5t6aJUk0UNE/view?usp=sharing">CheemsChaps-Demo Video 1</a>
+<a href="https://drive.google.com/file/d/1iBMNdAej-kbDxPGT9k8_Q5t6aJUk0UNE/view?usp=sharing">Demo Video 1</a>
     <br>
     <a href="https://docs.google.com/document/d/18CSPDD1SnMIpAknKGA97uaO6s_-WgM7UnW_6i9DhmC4/edit?usp=sharing">SRS Document - Demo 1</a>
     <br>
 
 ### Demo 2
 
-<a href="https://drive.google.com/file/d/1bbkz5DlxMrSKnEIY9LDXKkoflCZH3Lga/view?usp=sharing">CheemsChaps-Demo Video 2</a>
+<a href="https://drive.google.com/file/d/1bbkz5DlxMrSKnEIY9LDXKkoflCZH3Lga/view?usp=sharing">Demo Video 2</a>
     <br>
     <a href="https://docs.google.com/document/d/18vKESVoNjol4EZzjzmbdzlKqipAGSXseNxcDelAnqaQ/edit?usp=sharing">SRS Document - Demo 2</a>
     <br>
@@ -19,7 +19,7 @@
     
 ### Demo 3
 
-<a href="https://drive.google.com/file/d/1NaXnfLn3lmfEGlzSfiJ8SzEfEWv57wFE/view?usp=sharing">CheemsChaps-Demo Video 3</a>
+<a href="https://drive.google.com/file/d/1NaXnfLn3lmfEGlzSfiJ8SzEfEWv57wFE/view?usp=sharing">Demo Video 3</a>
     <br>
     <a href="https://docs.google.com/document/d/1kCEYDX8cWRBNyEANp6VYXPSW7PHgUMOl1XVQNcb5Iss/edit?usp=sharing">SRS Document - Demo 3</a>
     <br>
@@ -32,7 +32,7 @@
     
  ### Demo 4
 
-<a href="https://drive.google.com/file/d/1UpuSrlKf8Xhl0jmQCrMddQ1kIloSAvZ8/view?usp=drivesdk">CheemsChaps - Demo Video 4</a>
+<a href="https://drive.google.com/file/d/1UpuSrlKf8Xhl0jmQCrMddQ1kIloSAvZ8/view?usp=drivesdk">Demo Video 4</a>
     <br>
     <a href="https://docs.google.com/document/d/1IdGO-9WVABvS56bSlV5UvK8dSdRHbSBDqQfw9_qe29w/edit?usp=sharing">SRS Document - Demo 4</a>
     <br>
