@@ -3,10 +3,6 @@ Go to <a href="https://theaupair.life/"><strong>theaupair.life</strong></a> and 
 
 <br/>
 
-### Tutorial
-
-<br/>
-
 ### To Contribute
 
 ```sh
