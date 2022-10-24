@@ -44,7 +44,7 @@ I have learnt and used many programming languages and frameworks throughout my s
 
 ## Seyuran Pillay 
 
-[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/priyolan-pillay-a603971b3)[![GitHub][github-shield]](https://github.com/priyo5)[![Email][ruben-email]](mailto:priyolan.pillay@gmail.com)
+[![LinkedIn][linkedin-shield]](https://www.linkedin.com/in/priyolan-pillay-a603971b3)[![GitHub][github-shield]](https://github.com/priyo5)[![Email][priyo-email]](mailto:priyolan.pillay@gmail.com)
 
 <img src="https://user-images.githubusercontent.com/100611949/167244623-60d184e0-29f2-49d7-86a1-d9b7cd0bce22.png" align="left" height="150px"/>
 
